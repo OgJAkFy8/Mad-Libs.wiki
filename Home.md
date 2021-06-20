@@ -14,8 +14,8 @@ This was a project that I started with my nephews a number of years ago to teach
 **./Mad-Libs** - 
 
 ## Root Folder Structure
-- **./Blank-Letters** - The program started from the idea of someone writing home from summer camp.  The "Letters" are the templates that need will be modified by the program when run. 
-- **./Examples** - A place for the earlier programs that still work. 
+- **./Blank-Letters** - The program started from the idea of someone writing home from summer camp.  The "Letters" are the templates that will be modified by the program when run. 
+- **./Examples of other versions** - A place for the earlier programs that still work. 
 - **./Sketchpad** - For notes, temp work and other items, that are not required for the program to run.
 - **./Sketchpad/Incomplete** - This is where the older programs went to die. 
 - **./modules** - The current program was built using modules.  This mostly due to the way I was building it.  I started using other parts of the older programs and put them into functions (def) which are called through the main program 'start_MadLibs.py' .  
